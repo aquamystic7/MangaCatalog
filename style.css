@@ -26,7 +26,7 @@ search-bar{
     color: white;
 }
 search-bar:focus{
-    outline: 2px solid #ff4757;
+    outline: 2px solid darkred;
 }
 manga-grid {
     display: grid;
@@ -36,5 +36,38 @@ manga-grid {
 }
 .manga-card {
     background-color: #1f1f1f;
-    
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.8s;
+    cursor: pointer;
+}
+.manga-card:hover {
+    transform:translate(-5px);
+
+}
+.manga-card img {
+    object-fit: cover;
+}
+.manga-card h3 {
+    font-size: 1rem;
+    text-align: center ;
+}
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-bottom: 40px;
+}
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: darkred;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+button:disabled {
+    background-color: #555;
+    cursor: not-allowed;
 }
