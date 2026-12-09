@@ -2,125 +2,123 @@
 
 body {
     margin: 0;
-    background-color: #170e12;
-    font-family: 'Space Grotesk', sans-serif;
-    color: #f1e5dc;
-}
+        background-color: #170e12;
+            font-family: 'Space Grotesk', sans-serif;
+                color: #f1e5dc;
+                }
 
-.card {
-    list-style: none;
-    padding: 40px;
-    background-color: #2b1b22;
-    color: #f1e5dc;
-    border: 1px solod #49313c;
-    border-radius: 10px;
-    text-align: center;
-}
+                .card {
+                    list-style: none;
+                        padding: 40px;
+                            background-color: #2b1b22;
+                                color: #f1e5dc;
+                                    border: 1px solod #49313c;
+                                        border-radius: 10px;
+                                            text-align: center;
+                                            }
 
-.card:hover{
-    animation: bounce 0.5s linear;
-}
+                                            .card:hover{
+                                                animation: bounce 0.5s linear;
+                                                }
 
-@keyframes bounce {
-    20%{
-        transform: translateY(-6px);
-    }
-    40% {
-        transform: translateY(0px);
-    }
-    60% {
-        transform: translateY(-2px);
-    }
-    80% {
-        transform: translateY(-0px);
-    }
-}
+                                                @keyframes bounce {
+                                                    20%{
+                                                            transform: translateY(-6px);
+                                                                }
+                                                                    40% {
+                                                                            transform: translateY(0px);
+                                                                                }
+                                                                                    60% {
+                                                                                            transform: translateY(-2px);
+                                                                                                }
+                                                                                                    80% {
+                                                                                                            transform: translateY(-0px);
+                                                                                                                }
+                                                                                                                }
 
-#search-bar {
-    display: block;
-    width: 100%;
-    max-width: 600px;
-    margin: 0 auto 40px auto;
-    padding: 15px 20px;
-    background-color: #2b1b22;
-    border: 1px solid #49313c;
-    border-radius: 10px;
-    color: #f1e5dc;
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 18px;
-    outline: none;
-    transition: border-color 0.2s;
-}
+                                                                                                                #search-bar {
+                                                                                                                    display: block;
+                                                                                                                        width: 100%;
+                                                                                                                            max-width: 600px;
+                                                                                                                                margin: 0 auto 40px auto;
+                                                                                                                                    padding: 15px 20px;
+                                                                                                                                        background-color: #2b1b22;
+                                                                                                                                            border: 1px solid #49313c;
+                                                                                                                                                border-radius: 10px;
+                                                                                                                                                    color: #f1e5dc;
+                                                                                                                                                        font-family: 'Space Grotesk', sans-serif;
+                                                                                                                                                            font-size: 18px;
+                                                                                                                                                                outline: none;
+                                                                                                                                                                    transition: border-color 0.2s;
+                                                                                                                                                                    }
 
-#search-bar:focus {
-    border-color:#c59a83;
-}
+                                                                                                                                                                    #search-bar:focus {
+                                                                                                                                                                        border-color:#c59a83;
+                                                                                                                                                                        }
 
-.card-title {
-    text-transform: capitalize;
-    font-size: 22px;
-    font-weight: 600;
-    letter-spacing: -0.7px;
-    margin-top: 20px;
-    margin-bottom: 5px;
-}
+                                                                                                                                                                        .card-title {
+                                                                                                                                                                            text-transform: capitalize;
+                                                                                                                                                                                font-size: 22px;
+                                                                                                                                                                                    font-weight: 600;
+                                                                                                                                                                                        letter-spacing: -0.7px;
+                                                                                                                                                                                            margin-top: 20px;
+                                                                                                                                                                                                margin-bottom: 5px;
+                                                                                                                                                                                                }
 
-.card-subtitle {
-    font-family: 'DM Mono', monospace;
-    font-size: 12px;
-    letter-spacing: 1px;
-    font-weight: 400;
-    color: #b79a9e;
-    margin-top: 5px;
-    margin-bottom: 0;
-}
+                                                                                                                                                                                                .card-subtitle {
+                                                                                                                                                                                                    font-family: 'DM Mono', monospace;
+                                                                                                                                                                                                        font-size: 12px;
+                                                                                                                                                                                                            letter-spacing: 1px;
+                                                                                                                                                                                                                font-weight: 400;
+                                                                                                                                                                                                                    color: #b79a9e;
+                                                                                                                                                                                                                        margin-top: 5px;
+                                                                                                                                                                                                                            margin-bottom: 0;
+                                                                                                                                                                                                                            }
 
-.card-image {
-    height: 180px;
-}
+                                                                                                                                                                                                                            .card-image {
+                                                                                                                                                                                                                                height: 180px;
+                                                                                                                                                                                                                                }
 
-#mangadex {
-    padding-inline-start: 0;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    grid-gap: 18px;
-}
+                                                                                                                                                                                                                                #mangadex {
+                                                                                                                                                                                                                                    padding-inline-start: 0;
+                                                                                                                                                                                                                                        display: grid;
+                                                                                                                                                                                                                                            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+                                                                                                                                                                                                                                                grid-gap: 18px;
+                                                                                                                                                                                                                                                }
 
-.container {
-    padding: 40px;
-    margin: 0 auto;
-}
+                                                                                                                                                                                                                                                .container {
+                                                                                                                                                                                                                                                    padding: 40px;
+                                                                                                                                                                                                                                                        margin: 0 auto;
+                                                                                                                                                                                                                                                        }
 
-h1 {
-    text-transform: uppercase;
-    text-align: center;
-    font-size: 54px;
-}
+                                                                                                                                                                                                                                                        h1 {
+                                                                                                                                                                                                                                                            text-transform: uppercase;
+                                                                                                                                                                                                                                                                text-align: center;
+                                                                                                                                                                                                                                                                    font-size: 54px;
+                                                                                                                                                                                                                                                                    }
 
-.footer {
-    margin-top: 60px;
-    padding: 25px 20px;
-    text-align: center;
-    border-top: 1px solid #49313c;
-    background-color: #211419;
-}
+                                                                                                                                                                                                                                                                    .footer {
+                                                                                                                                                                                                                                                                        margin-top: 60px;
+                                                                                                                                                                                                                                                                            padding: 25px 20px;
+                                                                                                                                                                                                                                                                                text-align: center;
+                                                                                                                                                                                                                                                                                    border-top: 1px solid #49313c;
+                                                                                                                                                                                                                                                                                        background-color: #211419;
+                                                                                                                                                                                                                                                                                        }
 
-.footer p {
-    margin: 0;
-    font-family: 'DM Mono', monospace;
-    font-size: 11px;
-    letter-spacing: 1px;
-    color: #b79a9e;
-}
+                                                                                                                                                                                                                                                                                        .footer p {
+                                                                                                                                                                                                                                                                                            margin: 0;
+                                                                                                                                                                                                                                                                                                font-family: 'DM Mono', monospace;
+                                                                                                                                                                                                                                                                                                    font-size: 11px;
+                                                                                                                                                                                                                                                                                                        letter-spacing: 1px;
+                                                                                                                                                                                                                                                                                                            color: #b79a9e;
+                                                                                                                                                                                                                                                                                                            }
 
-.footer a {
-    color: #c59a83;
-    text-decoration: none;
-}
+                                                                                                                                                                                                                                                                                                            .footer a {
+                                                                                                                                                                                                                                                                                                                color: #c59a83;
+                                                                                                                                                                                                                                                                                                                    text-decoration: none;
+                                                                                                                                                                                                                                                                                                                    }
 
-.footer-something {
-    margin-top: 10px !important;
-    color: #c59a83 !important;
-    font-style: italic;
-    letter-spacing: 1.5px;
-}
+                                                                                                                                                                                                                                                                                                                    .footer-something {
+                                                                                                                                                                                                                                                                                                                        margin-top: 10px !important;
+                                                                                                                                                                                                                                                                                                                            color: #c59a83 !important;
+                                                                                                                                                                                                                                                                                                                                font-style: italic;
