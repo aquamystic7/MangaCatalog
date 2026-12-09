@@ -1,9 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap');
 
-* {
-    box-sizing: border-box;
-}
-
 body {
     margin: 0;
     background-color: #170e12;
@@ -11,18 +7,33 @@ body {
     color: #f1e5dc;
 }
 
-.container {
+.card {
+    list-style: none;
     padding: 40px;
-    margin: 0 auto;
+    background-color: #2b1b22;
+    color: #f1e5dc;
+    border: 1px solod #49313c;
+    border-radius: 10px;
+    text-align: center;
 }
 
-h1 {
-    text-transform: uppercase;
-    text-align: center;
-    font-size: 54px;
-    margin-bottom: 30px;
-    letter-spacing: -1px;
-    color: darkgrey;
+.card:hover{
+    animation: bounce 0.5s linear;
+}
+
+@keyframes bounce {
+    20%{
+        transform: translateY(-6px);
+    }
+    40% {
+        transform: translateY(0px);
+    }
+    60% {
+        transform: translateY(-2px);
+    }
+    80% {
+        transform: translateY(-0px);
+    }
 }
 
 #search-bar {
@@ -43,35 +54,6 @@ h1 {
 
 #search-bar:focus {
     border-color:#c59a83;
-;
-}
-
-#manga-grid {
-    padding-inline-start: 0;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    grid-gap: 18px; 
-}
-
-.card {
-    list-style: none;
-    padding: 40px;
-    background-color: #2b1b22;
-    color: #f1e5dc;
-    border: 1px solid #49313c;
-    border-radius: 10px;
-    text-align: center;
-}
-
-.card:hover {
-    animation: bounce 0.5s linear;
-}
-
-@keyframes bounce {
-    20% { transform: translateY(-6px); }
-    40% { transform: translateY(0px); }
-    60% { transform: translateY(-2px); }
-    80% { transform: translateY(-0px); }
 }
 
 .card-title {
@@ -94,9 +76,25 @@ h1 {
 }
 
 .card-image {
-    height: 250px;
-    border-radius: 5px;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    height: 180px;
+}
+
+#mangadex {
+    padding-inline-start: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-gap: 18px;
+}
+
+.container {
+    padding: 40px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 54px;
 }
 
 .footer {
